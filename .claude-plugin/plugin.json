@@ -1,0 +1,21 @@
+{
+  "name": "deckwren",
+  "displayName": "Deckwren",
+  "version": "1.0.0",
+  "description": "Deckwren's version of the traditional card game Kings in the Corner, in Claude: any rule, quoted by its number; every move the rules allow on a table you describe; and a finished hand scored by the game's score rule. No sign-in.",
+  "author": {
+    "name": "Deckwren",
+    "email": "hello@deckwren.com",
+    "url": "https://deckwren.com"
+  },
+  "homepage": "https://deckwren.com/connector/",
+  "privacyPolicyUrl": "https://deckwren.com/privacy/",
+  "repository": "https://github.com/deckwren/deckwren-plugin",
+  "license": "MIT",
+  "keywords": [
+    "card games",
+    "card game rules",
+    "kings in the corner",
+    "scoring"
+  ]
+}

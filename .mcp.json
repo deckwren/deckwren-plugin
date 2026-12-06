@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deckwren": {
+      "type": "http",
+      "url": "https://deckwren.com/mcp"
+    }
+  }
+}

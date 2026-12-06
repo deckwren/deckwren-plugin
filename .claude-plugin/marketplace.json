@@ -1,0 +1,18 @@
+{
+  "name": "deckwren",
+  "owner": {
+    "name": "Deckwren",
+    "email": "hello@deckwren.com"
+  },
+  "metadata": {
+    "description": "Deckwren's plugins for Claude: traditional card games' rules, from Deckwren's own rules text and game engine."
+  },
+  "plugins": [
+    {
+      "name": "deckwren",
+      "source": "./",
+      "description": "The rules of Kings in the Corner, the moves a table allows, and a finished hand scored, in Deckwren's version of the game.",
+      "version": "1.0.0"
+    }
+  ]
+}
